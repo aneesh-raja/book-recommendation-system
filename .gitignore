@@ -1,0 +1,11 @@
+# Raw Kaggle datasets (not needed for the deployed app)
+Books.csv
+Ratings.csv
+Users.csv
+
+# Extra images from the Kaggle download
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
